@@ -8,6 +8,11 @@ import Container from './compunents/Container'
 import Banner from './compunents/Banner'
 import Bannarcounty from './compunents/Bannarcounty'
 import Imgsection from './compunents/Imgsection'
+import Company from './compunents/Company'
+import BioSool from './compunents/BioSool'
+import Loremimg from './Loremimg'
+import Contain from './compunents/Contain'
+import Footer from './Footer'
 
 function App() {
   return (
@@ -17,6 +22,11 @@ function App() {
       <Banner />
       <Bannarcounty/>
       <Imgsection/>
+      <Company/>
+      <BioSool/>
+      <Loremimg/>
+      <Contain/>
+      <Footer/>
     </>
   )
 }
