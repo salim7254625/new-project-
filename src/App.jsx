@@ -13,12 +13,14 @@ import BioSool from './compunents/BioSool'
 import Loremimg from './Loremimg'
 import Contain from './compunents/Contain'
 import Footer from './Footer'
+import SliderScoll from './SliderScoll'
 
 function App() {
   return (
     <>
       <Header />
       <Nabbar />
+    <SliderScoll/>
       <Banner />
       <Bannarcounty/>
       <Imgsection/>
